@@ -1,10 +1,12 @@
+import { armoriq } from "./armoriq";
+
 export const pmPortfolio = {
-  intro: "I’m a Product Manager who turns customer needs into clear priorities and products that ship.",
-  bio: "I’ve taken products from early discovery through launch: interviewing customers, shaping the roadmap, working with engineering, and improving adoption. My experience includes founding product work at ArmorIQ and platform product management at AccelChain.",
+  intro: "I lead the products developers use to govern AI agents.",
+  bio: "I joined ArmorIQ as its first hire and founding product manager. I’ve owned the product roadmap from the start, led launches and growth, and contributed code. Today I lead developer products and developer relations, and work with the founders on hiring and operations.",
   supporting:
     "Previously at AccelChain (Acqui-hired), I combined product management and developer relations to improve platform onboarding and launch Marketplace.",
   actions: {
-    work: "Explore my product work",
+    work: "See my work at ArmorIQ",
     email: "Email me",
     resume: "Résumé PDF ↗",
     requestResume: "Request résumé by email",
@@ -23,9 +25,9 @@ export const pmPortfolio = {
     "Fellowship work and independent explorations of activation, onboarding, and user experience.",
   footer: "Let’s talk product",
   footerDescription:
-    "Get in touch about product roles, teams, or something I’m building.",
+    "Get in touch about developer products, agent evaluations, or something you’re building.",
   workIntro:
-    "My roles across product discovery, developer experience, and launches. Start with the selected stories for the decisions behind the work.",
+    "How I’ve led developer products, improved onboarding, and built programs that bring developer feedback into product decisions.",
 };
 
 export const productCases = [
@@ -51,20 +53,20 @@ export const productCases = [
   {
     slug: "armoriq",
     company: "ArmorIQ",
-    title: "A shared foundation for agent security products",
+    title: "Building the developer product portfolio at ArmorIQ",
     summary:
-      "Defined the API and SDK foundation for agent security, connecting customer discovery, integration requirements, and product launches.",
-    focus: "AI product · Platform strategy · Developer experience",
-    outcome: "ArmorClaude, ArmorCodex, and ArmorClaw shipped",
-    role: "First hire and Founding Product Manager; now also Chief of Staff",
+      "Built the product function as ArmorIQ’s first hire, led ArmorTools and its plugins from roadmap through growth, and proposed Intent Gym.",
+    focus: "Developer products · Agent tooling · Evaluations",
+    outcome: "Three initial integrations shipped on a shared foundation",
+    role: armoriq.role,
     context:
-      "Manual integrations had become an onboarding bottleneck. AI engineers and security teams needed a clearer way to integrate runtime security into agent workflows.",
+      "I joined ArmorIQ as its first hire and founding product manager, when the product was still an idea. I set the early roadmap, worked directly with developers, and saw that manual integrations were slowing onboarding. Developers needed a consistent way to add security controls to their agent workflows.",
     decision:
-      "Define a shared API and SDK foundation across products. I specified authentication, policy invocation, tool permissions, logging, failure states, usage metering, and integration behavior so the products could build on one integration pattern.",
+      "I defined a shared API and SDK across products so each integration could reuse the same rules for authentication, permissions, policy checks, and logging.",
     approach:
-      "I owned product direction and requirements, prototyped user journeys, and partnered with engineering on API contracts and release readiness. Security evaluation work considered prompt injection, tool misuse, excessive permissions, and the balance between enforcement, developer experience, and latency.",
+      "I turned developer feedback into roadmap priorities, prototyped onboarding flows, and contributed code on GitHub. I worked with engineers on API contracts and release readiness, then used demos, events, and technical talks to introduce the tools and learn where developers got stuck.",
     outcomeDetail:
-      "ArmorClaude, ArmorCodex, and ArmorClaw shipped using one integration pattern. My responsibilities spanned discovery, product definition, prototyping, and launch coordination; engineering delivery was a team effort.",
+      "The team shipped ArmorClaude, ArmorCodex, and ArmorClaw using the same integration pattern. I lead ArmorTools growth and the roadmap for its plugins. I also proposed Intent Gym and now lead the evaluation work with engineering.",
     evidence: [],
   },
 ];

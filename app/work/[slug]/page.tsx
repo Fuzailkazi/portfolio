@@ -1,4 +1,5 @@
 import { caseLabels, productCases } from "@/content/pm-portfolio";
+import { armoriq } from "@/content/armoriq";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { work, workPage } from "@/content/work";
@@ -74,6 +75,22 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
                 <p>{section.text}</p>
               </section>
             ))}
+            {slug === "armoriq" &&
+              armoriq.workAreas.map((area) => (
+                <section id={area.id} key={area.id}>
+                  <h2>{area.title}</h2>
+                  <p>{area.detail}</p>
+                  {area.resources.length > 0 && (
+                    <div className="armoriq-resource-links">
+                      {area.resources.map((resource) => (
+                        <a className="text-link" href={resource.href} key={resource.href}>
+                          {resource.label} <span aria-hidden="true">↗</span>
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </section>
+              ))}
           </div>
         )}
         <details className="role-details" open={productCase ? undefined : true}>
