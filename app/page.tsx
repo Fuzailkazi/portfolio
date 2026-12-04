@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ChangelogTail } from "@/components/ui/ChangelogTail";
+import { armoriq } from "@/content/armoriq";
 import { site } from "@/content/site";
 import { experience } from "@/content/experience";
 import { projects } from "@/content/projects";
@@ -47,10 +48,31 @@ export default async function HomePage() {
         <h2 className="profile-positioning">{pmPortfolio.intro}</h2>
         <p>{pmPortfolio.bio}</p>
         <div className="profile-links">
-          <Link className="primary-action" href="/work">
+          <Link className="primary-action" href={armoriq.workHref}>
             {pmPortfolio.actions.work} →
           </Link>
           <Link href="/about">{pmPortfolio.actions.about}</Link>
+        </div>
+      </section>
+
+      <section className="portfolio-section" aria-labelledby="armoriq-work">
+        <div className="section-heading">
+          <h2 id="armoriq-work">{armoriq.portfolioTitle}</h2>
+        </div>
+        <div className="armoriq-work-grid">
+          {armoriq.workAreas.map((area) => (
+            <article className="armoriq-work-card" key={area.id}>
+              <h3>{area.title}</h3>
+              <p>{area.summary}</p>
+              <div className="armoriq-resource-links">
+                {area.homeLinks.map((link) => (
+                  <Link className="text-link" href={link.href} key={link.href}>
+                    {link.label} <span aria-hidden="true">{link.href.startsWith("/") ? "→" : "↗"}</span>
+                  </Link>
+                ))}
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
