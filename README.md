@@ -1,6 +1,6 @@
 # Fuzail Kazi — Portfolio
 
-Personal portfolio of Fuzail Kazi, an AI product manager and builder working across product engineering, developer relations, and go-to-market.
+Personal portfolio of Fuzail Kazi, Head of Developer Products and Chief of Staff at ArmorIQ.
 
 The site brings together:
 
@@ -51,4 +51,4 @@ Set `NEXT_PUBLIC_SITE_URL` to the public origin (including `https://`) before bu
 
 Set `RESUME_URL` to a public résumé PDF URL to show the download link. Without it, contact actions offer a résumé request by email.
 
-The PM introduction and selected professional stories live in `content/pm-portfolio.ts`. The stories summarize existing experience; measurement windows, baseline values, and supporting screenshots still need source material before they can be added.
+The ArmorIQ role, product descriptions, and resource links live in `content/armoriq.ts`. The homepage introduction and selected professional stories live in `content/pm-portfolio.ts`.

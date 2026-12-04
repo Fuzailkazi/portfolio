@@ -1,21 +1,27 @@
+import { armoriq } from "./armoriq";
+
 export const experience = [
   {
     company: "ArmorIQ",
-    role: "Chief of Staff · Founding Product Manager",
+    role: armoriq.role,
     period: "2025 — present",
     summary:
-      "Joined as **ArmorIQ's first hire and founding product manager**, building the product function for its agent runtime security SDK and platform. As **Chief of Staff**, I work directly with the founders across product, customers, hiring, India GTM, and company operations.",
+      "I joined as **ArmorIQ’s first hire and founding product manager** and owned the roadmap from the start. I now lead developer products and developer relations, and work with the founders across product strategy, marketing, growth, and engineering.",
     contributions: [
+      "**Lead the roadmap, launches, and growth** for ArmorTools and its plugins, and lead product direction for the SDK.",
+      "**Proposed Intent Gym and lead it with engineers**, defining how we evaluate whether agent actions match the tasks they were given.",
+      "**Lead developer relations**, including the ArmorIQ Cookbook, documentation, developer events, and technical talks.",
+      "**Contribute code on GitHub**, including work on ArmorTools, the ArmorIQ platform frontend, and prototypes that help test product decisions.",
       "**Owned product vision, strategy, and roadmap** for the agent runtime security SDK and platform, serving AI engineers, security teams, and internal product teams. Built the product function around **250+ discovery conversations**.",
       "**Defined the shared API and SDK foundation** across authentication, policy invocation, tool permissions, logging, failure states, usage metering, and integration behavior.",
       "**Improved the SDK adoption journey** by instrumenting activation, diagnosing integration failures, and prioritizing documentation and developer experience.",
-      "**Shipped three security products from one integration pattern: ArmorClaude, ArmorCodex, and ArmorClaw.** ArmorGemini is in development.",
+      "**Shipped ArmorClaude, ArmorCodex, and ArmorClaw on one integration pattern** in partnership with engineering.",
       "**Supported customer adoption at ArmorIQ**, building tailored demos, onboarding customers and partners, and translating their feedback into product improvements.",
       "**Owned security evaluation strategy** for prompt injection, tool misuse, excessive permissions, and unsafe agent behavior, balancing enforcement with developer experience and latency budgets.",
-      "**Lead India GTM and developer programs**, connecting university and community partnerships to adoption; organized **20+ events in one year** and own documentation, cookbook examples, and developer-facing launch content.",
+      "**Lead India go-to-market**, connecting university and community partnerships to developer adoption.",
     ],
-    href: "/work/armoriq",
-    linkLabel: "Read the full story →",
+    href: armoriq.workHref,
+    linkLabel: "Read the ArmorIQ case study →",
   },
   {
     company: "AccelChain",

@@ -1,10 +1,12 @@
+import { armoriq } from "./armoriq";
+
 export const pmPortfolio = {
-  intro: "I’m a Product Manager who turns customer needs into clear priorities and products that ship.",
-  bio: "I’ve taken products from early discovery through launch: interviewing customers, shaping the roadmap, working with engineering, and improving adoption. My experience includes founding product work at ArmorIQ and platform product management at AccelChain.",
+  intro: "I work with founders on what to build, how to launch it, and how to grow adoption.",
+  bio: "I joined ArmorIQ as its first hire and founding product manager and owned the roadmap from the start. Today I lead the products developers use to govern AI agents, run developer relations, and contribute code. As Chief of Staff, I work with the founders on product strategy, marketing, growth, and what we need from engineering to deliver.",
   supporting:
     "Previously at AccelChain (Acqui-hired), I combined product management and developer relations to improve platform onboarding and launch Marketplace.",
   actions: {
-    work: "Explore my product work",
+    work: "See my work at ArmorIQ",
     email: "Email me",
     resume: "Résumé PDF ↗",
     requestResume: "Request résumé by email",
@@ -23,9 +25,9 @@ export const pmPortfolio = {
     "Fellowship work and independent explorations of activation, onboarding, and user experience.",
   footer: "Let’s talk product",
   footerDescription:
-    "Get in touch about product roles, teams, or something I’m building.",
+    "Get in touch about developer products, agent evaluations, or something you’re building.",
   workIntro:
-    "My roles across product discovery, developer experience, and launches. Start with the selected stories for the decisions behind the work.",
+    "How I’ve worked with founders on company priorities, led developer products, and helped teams launch and grow them.",
 };
 
 export const productCases = [
@@ -46,25 +48,35 @@ export const productCases = [
       "I helped improve the platform deployment flow, reviewed the experience before launch, and supported developers with documentation, tutorials, and workshops.",
     outcomeDetail:
       "The deployment flow changes reduced time-to-first-deploy by 35%. This was a team outcome; my contribution covered developer research, product scoping, deployment guidance, and collaboration with engineering.",
+    additionalStory: {
+      id: "marketplace-launch",
+      title: "Launching AccelChain Marketplace",
+      text: "I led product planning and launch for Marketplace. I defined how developers would discover projects built in the ecosystem and worked with the team on the user flows. Marketplace became AccelChain’s largest acquisition channel within two months.",
+    },
     evidence: [{ value: "35%", label: "less time to first deploy" }],
   },
   {
     slug: "armoriq",
     company: "ArmorIQ",
-    title: "A shared foundation for agent security products",
+    title: "Building the developer product portfolio at ArmorIQ",
     summary:
-      "Defined the API and SDK foundation for agent security, connecting customer discovery, integration requirements, and product launches.",
-    focus: "AI product · Platform strategy · Developer experience",
-    outcome: "ArmorClaude, ArmorCodex, and ArmorClaw shipped",
-    role: "First hire and Founding Product Manager; now also Chief of Staff",
+      "Built the product function as ArmorIQ’s first hire, led ArmorTools and its plugins from roadmap through growth, and proposed Intent Gym.",
+    focus: "Developer products · Agent tooling · Evaluations",
+    outcome: "Three initial integrations shipped on a shared foundation",
+    role: armoriq.role,
     context:
-      "Manual integrations had become an onboarding bottleneck. AI engineers and security teams needed a clearer way to integrate runtime security into agent workflows.",
+      "I joined ArmorIQ as its first hire and founding product manager, when the product was still an idea. I set the early roadmap, worked directly with developers, and saw that manual integrations were slowing onboarding. Developers needed a consistent way to add security controls to their agent workflows.",
     decision:
-      "Define a shared API and SDK foundation across products. I specified authentication, policy invocation, tool permissions, logging, failure states, usage metering, and integration behavior so the products could build on one integration pattern.",
+      "I defined a shared API and SDK across products so each integration could reuse the same rules for authentication, permissions, policy checks, and logging.",
     approach:
-      "I owned product direction and requirements, prototyped user journeys, and partnered with engineering on API contracts and release readiness. Security evaluation work considered prompt injection, tool misuse, excessive permissions, and the balance between enforcement, developer experience, and latency.",
+      "I turned developer feedback into roadmap priorities, prototyped onboarding flows, and contributed code on GitHub. I worked with engineers on API contracts and release readiness, then used demos, events, and technical talks to introduce the tools and learn where developers got stuck.",
     outcomeDetail:
-      "ArmorClaude, ArmorCodex, and ArmorClaw shipped using one integration pattern. My responsibilities spanned discovery, product definition, prototyping, and launch coordination; engineering delivery was a team effort.",
+      "The team shipped ArmorClaude, ArmorCodex, and ArmorClaw using the same integration pattern. I lead ArmorTools growth and the roadmap for its plugins. I also proposed Intent Gym and now lead the evaluation work with engineering.",
+    additionalStory: {
+      id: "chief-of-staff",
+      title: "Chief of Staff at ArmorIQ",
+      text: "I bring customer and developer feedback to the founders when we discuss product and growth priorities. For launches, I coordinate engineering release readiness with developer documentation, demos, marketing content, and outreach. I also work with the founders on India go-to-market and coordinate hiring across engineering, marketing, design, and developer relations.",
+    },
     evidence: [],
   },
 ];

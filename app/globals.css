@@ -173,6 +173,48 @@ html {
 .portfolio-section {
   margin-top: 48px;
 }
+.armoriq-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--border);
+}
+.armoriq-work-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+}
+.armoriq-work-card + .armoriq-work-card {
+  border-inline-start: 1px solid var(--border);
+}
+.armoriq-work-card p {
+  flex: 1;
+  margin: 8px 0 12px;
+  color: var(--text-2);
+  font-size: 14px;
+}
+.armoriq-resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 14px;
+}
+.armoriq-resource-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+}
+.product-story .armoriq-resource-links {
+  margin-top: 10px;
+}
+@media (max-width: 640px) {
+  .armoriq-work-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .armoriq-work-card + .armoriq-work-card {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--border);
+  }
+}
 .section-heading {
   display: flex;
   align-items: baseline;

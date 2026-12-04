@@ -1,11 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ChangelogTail } from "@/components/ui/ChangelogTail";
+import { armoriq } from "@/content/armoriq";
 import { site } from "@/content/site";
 import { experience } from "@/content/experience";
 import { projects } from "@/content/projects";
 import { projectStories } from "@/content/project-stories";
-import { pmPortfolio } from "@/content/pm-portfolio";
+import { pmPortfolio, productCases } from "@/content/pm-portfolio";
 import { getAllNotes } from "@/lib/notes";
 
 function renderEmphasis(text: string) {
@@ -47,10 +48,31 @@ export default async function HomePage() {
         <h2 className="profile-positioning">{pmPortfolio.intro}</h2>
         <p>{pmPortfolio.bio}</p>
         <div className="profile-links">
-          <Link className="primary-action" href="/work">
+          <Link className="primary-action" href={armoriq.workHref}>
             {pmPortfolio.actions.work} →
           </Link>
           <Link href="/about">{pmPortfolio.actions.about}</Link>
+        </div>
+      </section>
+
+      <section className="portfolio-section" aria-labelledby="armoriq-work">
+        <div className="section-heading">
+          <h2 id="armoriq-work">{armoriq.portfolioTitle}</h2>
+        </div>
+        <div className="armoriq-work-grid">
+          {armoriq.workAreas.map((area) => (
+            <article className="armoriq-work-card" key={area.id}>
+              <h3>{area.title}</h3>
+              <p>{area.summary}</p>
+              <div className="armoriq-resource-links">
+                {area.homeLinks.map((link) => (
+                  <Link className="text-link" href={link.href} key={link.href}>
+                    {link.label} <span aria-hidden="true">{link.href.startsWith("/") ? "→" : "↗"}</span>
+                  </Link>
+                ))}
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
@@ -61,18 +83,27 @@ export default async function HomePage() {
             View all →
           </Link>
         </div>
-        {experience.map((item) => (
-          <article className="profile-experience" key={item.company}>
-            <div className="experience-title">
-              <Link href={`/work#${item.company.toLowerCase().replaceAll(" ", "-")}`}>
-                <h3>{item.displayCompany ?? item.company}</h3>
-              </Link>
-              <span>{item.period}</span>
-            </div>
-            <p className="profile-role">{item.role}</p>
-            <p>{renderEmphasis(item.summary)}</p>
-          </article>
-        ))}
+        {experience.map((item) => {
+          const story = productCases.find((entry) => item.href === `/work/${entry.slug}`)?.additionalStory;
+
+          return (
+            <article className="profile-experience" key={item.company}>
+              <div className="experience-title">
+                <Link href={`/work#${item.company.toLowerCase().replaceAll(" ", "-")}`}>
+                  <h3>{item.displayCompany ?? item.company}</h3>
+                </Link>
+                <span>{item.period}</span>
+              </div>
+              <p className="profile-role">{item.role}</p>
+              <p>{renderEmphasis(item.summary)}</p>
+              {item.href && story && (
+                <Link className="text-link mt-2 inline-block" href={`${item.href}#${story.id}`}>
+                  {story.title} <span aria-hidden="true">→</span>
+                </Link>
+              )}
+            </article>
+          );
+        })}
       </section>
 
       <section className="portfolio-section">

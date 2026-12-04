@@ -1,4 +1,6 @@
 import type { WorkItem, WorkPageContent } from "@/lib/types";
+import { armoriq } from "./armoriq";
+import { site } from "./site";
 
 export const workPage: WorkPageContent = {
   beforeLabel: "Before",
@@ -28,9 +30,9 @@ export const work: WorkItem[] = [
     before:
       "ArmorIQ began as an idea that needed product direction, customer learning, developer adoption, and company-wide execution to become real.",
     after:
-      "I joined as the first hire and now serve as Chief of Staff, working with the founders across product, customers, developer relations, GTM, hiring, and operations.",
+      "I joined as the first hire and founding product manager. I now lead developer products and developer relations, and also serve as Chief of Staff.",
     call: "Connect product decisions to customer evidence, developer adoption, and the execution needed to move the company forward.",
-    scope: "Chief of Staff · Founding Product Manager",
+    scope: armoriq.role,
     category: "ArmorIQ · 2025–present",
     detailLinkText: "Read the full story →",
     detailTitleSuffix: " · full story",
@@ -38,9 +40,9 @@ export const work: WorkItem[] = [
     hasCase: true,
     full: false,
     caseStudy: {
-      scope: "Chief of Staff · Founding Product Manager",
+      scope: armoriq.role,
       intro:
-        "I joined ArmorIQ as its **first hire and founding product manager**, building the product function for its agent runtime security SDK and platform. I owned product vision, strategy, and roadmap for AI engineers, security teams, and internal product teams. As **Chief of Staff**, I also work directly with the founders across hiring, India GTM, developer programs, and company operations.",
+        "I built ArmorIQ’s product function as its **first hire and founding product manager**. I now lead developer products and developer relations, and as **Chief of Staff** I work with the founders across hiring, India go-to-market, and company operations.",
       chapters: [
         {
           title: "Chief of Staff",
@@ -60,16 +62,16 @@ export const work: WorkItem[] = [
             "**Built ArmorIQ's product function from zero**, defining the ideal customer profile, discovery loops, specifications, backlog rituals, and stakeholder alignment through **250+ conversations with AI engineers, security leads, and design partners**.",
             "**Prototyped product designs, user journeys, and onboarding experiences** using wireframes and working prototypes to explore how customers would discover, integrate, and use ArmorIQ.",
             "**Defined the shared API and SDK foundation every ArmorIQ product builds on**, including authentication, policy invocation, tool permissions, logging, failure states, usage metering, and integration semantics. This addressed manual integrations that had become an onboarding bottleneck.",
-            "**Led market research, product planning, and GTM planning for Armor Tools**, an ArmorIQ product, including work around ArmorClaude, ArmorCodex, and ArmorClaw.",
-            "**Shipped three security products from one integration pattern: ArmorClaude, ArmorCodex, and ArmorClaw.** ArmorGemini is in development.",
-            "**Used research with 337 developers to inform Armor Tools' direction**, investigating coding-agent workflows and gaps in visibility, control, and trust.",
+            "**Lead the roadmap and growth for ArmorTools and its plugins**, from market research and requirements through launch and developer adoption.",
+            "**Shipped ArmorClaude, ArmorCodex, and ArmorClaw on one integration pattern** in partnership with engineering.",
+            "**Used research with 337 developers to inform ArmorTools’ direction**, investigating coding-agent workflows and gaps in visibility, control, and trust.",
             "**Own product execution from requirements through release readiness**, writing specifications, coordinating backlog and sprint planning, testing product flows, and bringing customer feedback into subsequent iterations.",
           ],
         },
         {
           title: "Technical contributions and product quality",
           points: [
-            "**Contribute directly to product development**, including Armor Tools, ArmorIQ platform frontend changes, and working prototypes that clarify product requirements.",
+            "**Contribute code on GitHub**, including ArmorTools, ArmorIQ platform frontend changes, and working prototypes that clarify product requirements.",
             "**Build demo agents and realistic SDK scenarios** to explore agent behavior, test integration workflows, and demonstrate customer use cases.",
             "**Partnered with engineering on AI agent interfaces and MCP-style tool approvals**, translating security and compliance needs into product requirements, API contracts, evaluations, and release plans.",
             "**Create tailored technical demos** for prospective customers and partners, adapting scenarios to their workflows and using their feedback to guide product improvements.",
@@ -95,13 +97,14 @@ export const work: WorkItem[] = [
             "**Improved the SDK adoption journey** by instrumenting activation, diagnosing integration failures, and prioritizing documentation and developer experience.",
             "**Supported customer adoption at ArmorIQ**, building tailored demos, onboarding customers and partners, and translating their feedback into product improvements.",
             "**Organized 20+ events in one year**, including hackathons and technical programs that helped developers explore and build with ArmorIQ.",
+            "**Give technical talks** to explain how developers can govern AI agents and hear where they need more support.",
             "**Run developer sessions on Twitter/X and Discord**, answer technical and product questions, and bring recurring feedback into product and documentation improvements.",
             "**Own launch planning and developer-facing content**, creating product demos, technical material, AI-assisted launch videos, and outreach around releases.",
             "**Lead India GTM and ecosystem engagement with founder input**, building relationships across universities, developer communities, events, and partners.",
           ],
         },
       ],
-      resources: [],
+      resources: [{ label: "My GitHub profile", href: site.social.github }],
     },
   },
   {
