@@ -48,6 +48,11 @@ export const productCases = [
       "I helped improve the platform deployment flow, reviewed the experience before launch, and supported developers with documentation, tutorials, and workshops.",
     outcomeDetail:
       "The deployment flow changes reduced time-to-first-deploy by 35%. This was a team outcome; my contribution covered developer research, product scoping, deployment guidance, and collaboration with engineering.",
+    additionalStory: {
+      id: "marketplace-launch",
+      title: "Launching AccelChain Marketplace",
+      text: "I led product planning and launch for Marketplace. I defined how developers would discover projects built in the ecosystem and worked with the team on the user flows. Marketplace became AccelChain’s largest acquisition channel within two months.",
+    },
     evidence: [{ value: "35%", label: "less time to first deploy" }],
   },
   {
@@ -67,6 +72,11 @@ export const productCases = [
       "I turned developer feedback into roadmap priorities, prototyped onboarding flows, and contributed code on GitHub. I worked with engineers on API contracts and release readiness, then used demos, events, and technical talks to introduce the tools and learn where developers got stuck.",
     outcomeDetail:
       "The team shipped ArmorClaude, ArmorCodex, and ArmorClaw using the same integration pattern. I lead ArmorTools growth and the roadmap for its plugins. I also proposed Intent Gym and now lead the evaluation work with engineering.",
+    additionalStory: {
+      id: "chief-of-staff",
+      title: "Chief of Staff at ArmorIQ",
+      text: "I bring customer and developer feedback to the founders when we discuss product and growth priorities. For launches, I coordinate engineering release readiness with developer documentation, demos, marketing content, and outreach. I also work with the founders on India go-to-market and coordinate hiring across engineering, marketing, design, and developer relations.",
+    },
     evidence: [],
   },
 ];

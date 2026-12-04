@@ -75,6 +75,10 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
                 <p>{section.text}</p>
               </section>
             ))}
+            <section id={productCase.additionalStory.id}>
+              <h2>{productCase.additionalStory.title}</h2>
+              <p>{productCase.additionalStory.text}</p>
+            </section>
             {slug === "armoriq" &&
               armoriq.workAreas.map((area) => (
                 <section id={area.id} key={area.id}>
