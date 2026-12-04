@@ -1,11 +1,12 @@
 import type { SiteContent } from "@/lib/types";
+import { armoriq } from "./armoriq";
 
 export const site: SiteContent = {
   name: "Fuzail Kazi",
   logo: "Fuzail",
-  role: "Product Manager · Product Strategy & Delivery",
+  role: `${armoriq.role} at ArmorIQ`,
   positioning:
-    "Product Manager experienced in customer discovery, product strategy, prioritization, and taking products from idea through launch.",
+    "Fuzail Kazi leads developer products and developer relations at ArmorIQ, including ArmorTools, the SDK, the Cookbook, and Intent Gym.",
   url: process.env.NEXT_PUBLIC_SITE_URL,
   social: {
     github: "https://github.com/Fuzailkazi",
