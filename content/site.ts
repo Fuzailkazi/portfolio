@@ -6,7 +6,7 @@ export const site: SiteContent = {
   logo: "Fuzail",
   role: `${armoriq.role} at ArmorIQ`,
   positioning:
-    "Fuzail Kazi leads developer products and developer relations at ArmorIQ, including ArmorTools, the SDK, the Cookbook, and Intent Gym.",
+    "Fuzail Kazi is Head of Developer Products and Chief of Staff at ArmorIQ, where he leads developer products and works with the founders on product strategy, launches, and growth.",
   url: process.env.NEXT_PUBLIC_SITE_URL,
   social: {
     github: "https://github.com/Fuzailkazi",

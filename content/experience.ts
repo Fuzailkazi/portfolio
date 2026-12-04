@@ -6,7 +6,7 @@ export const experience = [
     role: armoriq.role,
     period: "2025 — present",
     summary:
-      "I joined as **ArmorIQ’s first hire and founding product manager** and owned the roadmap from the start. I now lead developer products, growth, and developer relations, and work with the founders on hiring and company operations.",
+      "I joined as **ArmorIQ’s first hire and founding product manager** and owned the roadmap from the start. I now lead developer products and developer relations, and work with the founders across product strategy, marketing, growth, and engineering.",
     contributions: [
       "**Lead the roadmap, launches, and growth** for ArmorTools and its plugins, and lead product direction for the SDK.",
       "**Proposed Intent Gym and lead it with engineers**, defining how we evaluate whether agent actions match the tasks they were given.",

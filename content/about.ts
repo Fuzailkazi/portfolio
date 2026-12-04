@@ -2,7 +2,7 @@ import type { AboutContent } from "@/lib/types";
 import { armoriq } from "./armoriq";
 
 export const about: AboutContent = {
-  bio: `I’m ${armoriq.role} at ArmorIQ. I lead the developer product portfolio and developer relations, and I work with the founders on hiring, launches, and company operations. I joined ArmorIQ as its first hire and founding product manager. Previously, I led product work at AccelChain, where I worked with engineers and developers to improve onboarding and launch Marketplace.`,
+  bio: `I’m ${armoriq.role} at ArmorIQ. I joined as the first hire and founding product manager and set the early roadmap. I now lead developer products and developer relations. As Chief of Staff, I work with the founders on product strategy, marketing, growth, and engineering priorities, alongside hiring and company operations. Previously, I helped improve onboarding at AccelChain and led the launch of Marketplace.`,
   labels: {
     trajectory: "Trajectory",
     whatIRun: "What I bring",

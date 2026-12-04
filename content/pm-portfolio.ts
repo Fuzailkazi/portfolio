@@ -1,8 +1,8 @@
 import { armoriq } from "./armoriq";
 
 export const pmPortfolio = {
-  intro: "I lead the products developers use to govern AI agents.",
-  bio: "I joined ArmorIQ as its first hire and founding product manager. I’ve owned the product roadmap from the start, led launches and growth, and contributed code. Today I lead developer products and developer relations, and work with the founders on hiring and operations.",
+  intro: "I work with founders on what to build, how to launch it, and how to grow adoption.",
+  bio: "I joined ArmorIQ as its first hire and founding product manager and owned the roadmap from the start. Today I lead the products developers use to govern AI agents, run developer relations, and contribute code. As Chief of Staff, I work with the founders on product strategy, marketing, growth, and what we need from engineering to deliver.",
   supporting:
     "Previously at AccelChain (Acqui-hired), I combined product management and developer relations to improve platform onboarding and launch Marketplace.",
   actions: {
@@ -27,7 +27,7 @@ export const pmPortfolio = {
   footerDescription:
     "Get in touch about developer products, agent evaluations, or something you’re building.",
   workIntro:
-    "How I’ve led developer products, improved onboarding, and built programs that bring developer feedback into product decisions.",
+    "How I’ve worked with founders on company priorities, led developer products, and helped teams launch and grow them.",
 };
 
 export const productCases = [
