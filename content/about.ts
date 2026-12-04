@@ -1,7 +1,8 @@
 import type { AboutContent } from "@/lib/types";
+import { armoriq } from "./armoriq";
 
 export const about: AboutContent = {
-  bio: "I’m a product operator focused on technical AI products. I work across product direction, developer adoption, go-to-market, and company operations, taking ideas from early discovery through a working product and into the hands of users. At ArmorIQ, I shape and ship AI products, build and test agent prototypes, and lead work across the India team. Earlier, I was a Product Manager at AccelChain (Acqui-hired), combining product ownership, code contributions, and developer relations.",
+  bio: `I’m ${armoriq.role} at ArmorIQ. I lead the developer product portfolio and developer relations, and I work with the founders on hiring, launches, and company operations. I joined ArmorIQ as its first hire and founding product manager. Previously, I led product work at AccelChain, where I worked with engineers and developers to improve onboarding and launch Marketplace.`,
   labels: {
     trajectory: "Trajectory",
     whatIRun: "What I bring",
@@ -11,8 +12,8 @@ export const about: AboutContent = {
     {
       version: "v3.1",
       role: "ArmorIQ · Chief of Staff",
-      date: "Apr 2026–now",
-      line: "Stepped into Chief of Staff: run the team and the operating cadence, and drive company goals home.",
+      date: "Apr 2026",
+      line: "Stepped into Chief of Staff and began coordinating hiring, launches, and operating priorities with the founders.",
     },
     {
       version: "v3.0.1",
@@ -24,7 +25,7 @@ export const about: AboutContent = {
       version: "v3.0",
       role: "ArmorIQ · AI PM",
       date: "Oct 2025",
-      line: "Joined when it was just an idea and helped take the AI product from 0 → 1: shaping the strategy, roadmap, and go-to-market.",
+      line: "Joined as the first hire and founding product manager, then set the early roadmap and helped take ArmorIQ from idea to launch.",
     },
     {
       version: "v2.0",
@@ -59,14 +60,14 @@ export const about: AboutContent = {
   ],
   runs: [
     {
-      name: "Product leadership",
+      name: "Developer products",
       description:
-        "At ArmorIQ, help take AI products from an early idea through product direction, market feedback, prototyping, and launch. I own Armor Tools, one of ArmorIQ’s products.",
+        "I lead the roadmap and growth for ArmorTools and its plugins, lead product direction for the SDK, and contribute code on GitHub.",
     },
     {
       name: "Developer relations",
       description:
-        "At AccelChain (Acqui-hired), paired product management with developer relations for a platform serving 5,000+ daily developers. At DApp World, worked with a community of 1,200+ developers.",
+        "I lead developer relations at ArmorIQ, including the Cookbook, documentation, and community events. I give technical talks and bring developer feedback into product planning.",
     },
     {
       name: "GTM and operations",
@@ -74,13 +75,13 @@ export const about: AboutContent = {
         "Lead India go-to-market and take responsibility for the local team, office operations, partnerships, and the coordination that keeps work moving.",
     },
     {
-      name: "Technical fluency",
+      name: "Intent evaluation",
       description:
-        "Build and test agent prototypes, work closely with engineering, and create documentation and examples that help developers put products to use.",
+        "I proposed Intent Gym and lead it with engineers to evaluate whether an agent’s actions match the task it was given.",
     },
   ],
   runScope:
-    "I’m most useful when product, engineering, developers, and go-to-market need to move together.",
+    "I work with engineers, developers, and the founders to decide what we build, how we release it, and what we improve after launch.",
   tasteLabels: {
     now: "Building",
     stack: "Stack",
