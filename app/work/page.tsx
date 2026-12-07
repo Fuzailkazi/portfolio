@@ -1,4 +1,5 @@
 import { pmPortfolio } from "@/content/pm-portfolio";
+import Image from "next/image";
 import Link from "next/link";
 import { experience } from "@/content/experience";
 
@@ -29,7 +30,18 @@ export default function WorkPage() {
         >
           <div>
             <span className="small-label">{item.period}</span>
-            <h2>{item.displayCompany ?? item.company}</h2>
+            <div className="flex items-center gap-2">
+              {item.logo && (
+                <Image
+                  src={item.logo}
+                  alt=""
+                  width={36}
+                  height={36}
+                  className="size-9 shrink-0 rounded-md border border-border bg-white object-contain"
+                />
+              )}
+              <h2>{item.displayCompany ?? item.company}</h2>
+            </div>
             <p className="item-role">{item.role}</p>
           </div>
           <div>
