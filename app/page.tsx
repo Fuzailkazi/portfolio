@@ -60,6 +60,7 @@ export default async function HomePage() {
           label="ArmorIQ results"
           metrics={[
             armorMetrics.launchRevenue,
+            armorMetrics.recurringRevenue,
             armorMetrics.sdkInstalls,
             armorMetrics.enterpriseArr,
           ]}
@@ -73,7 +74,7 @@ export default async function HomePage() {
         <div className="armoriq-work-grid">
           {armoriq.workAreas.filter((area) => area.summary).map((area) => (
             <article className="armoriq-work-card" key={area.id}>
-              <h3>{area.title}</h3>
+              <h3>{area.homeTitle ?? area.title}</h3>
               <p>{area.summary}</p>
               <div className="armoriq-resource-links">
                 {area.homeLinks.map((link) => (

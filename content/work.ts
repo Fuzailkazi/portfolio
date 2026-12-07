@@ -108,9 +108,9 @@ export const work: WorkItem[] = [
     title: "Product management at AccelChain (Acqui-hired)",
     icon: "rocket",
     before:
-      "AccelChain needed stronger developer activation, clearer onboarding, and ecosystem products that could turn grant-backed blockchain work into adoption.",
+      "AccelChain needed to support more blockchain ecosystems and help more developers reach a successful first deployment.",
     after:
-      "In my Product Manager role, I focused on product planning, developer onboarding, Marketplace, and developer education.",
+      "I built platform integrations, improved developer activation, ran developer education, and led the Marketplace launch.",
     call: "Use developer feedback, partner requirements, and product data together to decide what to build next.",
     scope: "Product Manager · AccelChain (Acqui-hired) · 2024–2025",
     category: "Professional experience",
@@ -119,28 +119,28 @@ export const work: WorkItem[] = [
     hasCase: true,
     full: false,
     caseStudy: {
-      scope: "Product Manager · Product management and developer relations",
+      scope: "Product Manager · Product engineering and developer relations",
       intro:
-        "My role at AccelChain combined **product management and developer relations**. I talked to developers, used their feedback to prioritize improvements, and worked with engineering to bring those changes into the platform. I also helped developers get started through documentation, workshops, and the Build Program.",
+        "At AccelChain, I **wrote software, managed product, and ran developer education**. I used what I learned from developers to prioritize integration and onboarding work, then helped ship those improvements. AccelChain reached **7,000 daily active users at peak**.",
       chapters: [
         {
           title: "Product discovery and priorities",
           points: [
-            "**Managed product priorities and requirements** for a platform serving **5,000+ daily active developers**, bringing developer feedback into roadmap discussions and release planning.",
+            "**Managed product priorities and release requirements**, using developer feedback to decide which integration and onboarding problems to address.",
             "**Used interviews and support conversations to understand where developers got stuck**, then worked with engineering to scope improvements and review the experience before launch.",
           ],
         },
         {
           title: "Platform onboarding and activation",
           points: [
-            "**Interviewed 30+ developers and helped improve the platform deployment flow**. The team’s changes reduced time-to-first-deploy by **35%**.",
-            "**Worked on deployment guidance and feature sequencing**, helping developers understand the platform and reach their first deployment.",
+            "**Improved the platform deployment flow** with engineering. The team’s changes reduced time to first deploy by **35%**.",
+            "**Improved activation** through clearer guidance and feature sequencing, helping more developers complete a first deployment.",
           ],
         },
         {
-          title: "Solana and Polkadot ecosystem work",
+          title: "Multichain product engineering",
           points: [
-            "**Contributed to platform integrations for Solana and Polkadot**, as part of the team's grant-supported work. I helped translate ecosystem requirements into product tasks and developer workflows.",
+            "**Built platform integrations across Pierra Chain, Dojima Network, Gnosis, Arbitrum, Avalanche, and other ecosystems**, turning network requirements into developer workflows.",
           ],
         },
         {

@@ -14,7 +14,7 @@ const opsCopilot = {
 
 export const armorMetrics = {
   launchRevenue: { value: "$80,000", label: "ArmorTools revenue in its first two months" },
-  recurringRevenue: { value: "$5,000", label: "ArmorTools monthly recurring revenue" },
+  recurringRevenue: { value: "$7,500", label: "ArmorTools monthly recurring revenue" },
   enterpriseArr: { value: "$300,000", label: "ArmorIQ enterprise ARR in the first few months" },
   enterpriseCustomers: { value: "≈15", label: "ArmorIQ enterprise customers" },
   paidCustomers: { value: "≈1,000", label: "ArmorTools paid customers" },
@@ -59,21 +59,23 @@ export const armoriq = {
     {
       id: sdkId,
       title: "SDK documentation",
+      homeTitle: "SDK docs & Cookbook",
       summary:
-        "I rebuilt the Python and TypeScript SDK docs around five steps to a first governed tool call.",
+        "I rebuilt Python and TypeScript SDK onboarding into five steps and built the open-source Cookbook so developers can start from a working agent.",
       detail:
         "I audited the SDK docs the way a new developer meets them. They started at step four of a ten-step journey, skipped sessions and the three enforcement modes, and described unreleased builds. Both Install SDK buttons led to a 404. I wrote the build spec and reorganized Python and TypeScript onboarding into five steps to a first governed tool call. We shipped the revamp to the development docs and checked it against the SDK developers could install. I also set one wording rule: the model proposes the plan, and the SDK captures it.",
-      homeLinks: [{ label: "How I rebuilt the docs", href: `${workHref}#${sdkId}` }],
+      homeLinks: [
+        { label: "How I rebuilt the docs", href: `${workHref}#${sdkId}` },
+        { label: "How I built the Cookbook", href: `${workHref}#${cookbookId}` },
+      ],
       resources: [{ ...sdk, label: "Explore the public SDK reference" }],
     },
     {
       id: cookbookId,
       title: "ArmorIQ Cookbook",
-      summary:
-        "I created an open-source library of runnable examples, from the recipe standard to the CI and the site at cookbook.armoriq.ai.",
       detail:
         "When I audited our 145 GitHub repositories, ArmorIQ had no runnable examples. I set the bar for a recipe: one real developer problem, one ArmorIQ capability, runnable end to end in under 15 minutes. Then I built the platform in three days across 28 pull requests: a recipe schema, a validator, CI checks, an official allowlist, and a recipe browser in the ArmorIQ design system. Recipes cover Google ADK, LangChain, CrewAI, Strands, MCP servers and Postgres in Python and TypeScript, and outside developers can contribute their own. My Google ADK ops copilot is an official recipe. It walks through allow, hold and block, including a support ticket carrying a prompt injection.",
-      homeLinks: [{ label: "How I built the Cookbook", href: `${workHref}#${cookbookId}` }],
+      homeLinks: [],
       resources: [cookbookSite, cookbook, opsCopilot],
     },
     {
