@@ -37,7 +37,7 @@ export const about: AboutContent = {
       version: "v2.0",
       role: "AccelChain (Acqui-hired) · Product Manager",
       date: "2024–25",
-      line: "Combined product management, code contributions, and developer relations for an AI and Web3 platform serving 5,000+ daily developers.",
+      line: "Built blockchain integrations, owned product decisions, and led developer advocacy for a platform that reached 7,000 daily active users at peak.",
     },
     {
       version: "v1.3",
