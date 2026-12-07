@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "the-people-putting-armoriq-on-the",
+    title: "The people putting ArmorIQ on the map",
+    date: "2026-12-01",
+    excerpt: "Meet the ArmorIQ ambassadors bringing developer meetups to their cities.",
+  },
+  {
     slug: "weekly-updates-1123-1127",
     title: "Weekly Updates (11/23 - 11/27)",
     date: "2026-11-30",
