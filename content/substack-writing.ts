@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "your-agent-will-read-something-that-794",
+    title: "Your agent will read something that lies to it. Here’s what happens next.",
+    date: "2026-11-26",
+    excerpt: "Introducing the ArmorIQ Cookbook, a collection of runnable examples for governed agents.",
+  },
+  {
     slug: "quietly-wrong",
     title: "Quietly Wrong",
     date: "2026-11-24",
