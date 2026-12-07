@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "quietly-wrong",
+    title: "Quietly Wrong",
+    date: "2026-11-24",
+    excerpt: "How an ordinary request can turn into an agent failure that’s easy to miss.",
+  },
+  {
     slug: "policy-studio-now-shows-how-your",
     title: "Policy Studio now shows how your agents actually use their tools",
     date: "2026-11-14",
