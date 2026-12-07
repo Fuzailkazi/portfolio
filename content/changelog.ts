@@ -8,6 +8,7 @@ export const changelogPage: ChangelogPageContent = {
 // Newest first. The top entry's version is the chip next to "Fuzail" on home,
 // and the top 3 are the changelog tail. Add a new line at the top each month.
 export const changelog: ChangelogEntry[] = [
+  { version: "v3.2", date: "Oct 2026", entry: "Became Head of Developer Products at ArmorIQ" },
   { version: "v3.1", date: "Apr 2026", entry: "Stepped into Chief of Staff at ArmorIQ" },
   {
     version: "v3.0.1",
