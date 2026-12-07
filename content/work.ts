@@ -1,5 +1,5 @@
 import type { WorkItem, WorkPageContent } from "@/lib/types";
-import { armoriq } from "./armoriq";
+import { armorMetrics, armoriq } from "./armoriq";
 import { site } from "./site";
 
 export const workPage: WorkPageContent = {
@@ -36,23 +36,20 @@ export const work: WorkItem[] = [
     category: "ArmorIQ · 2025–present",
     detailLinkText: "Read the full story →",
     detailTitleSuffix: " · full story",
-    figures: [{ value: "20+", label: "events organized in one year" }],
+    figures: [armorMetrics.launchRevenue, armorMetrics.recurringRevenue],
     hasCase: true,
     full: false,
     caseStudy: {
       scope: armoriq.role,
       intro:
-        "I built ArmorIQ’s product function as its **first hire and founding product manager**. I now lead developer products and developer relations, and as **Chief of Staff** I work with the founders across hiring, India go-to-market, and company operations.",
+        "I built ArmorIQ’s product function as its **first hire and founding product manager**. I now lead developer products and developer relations. As **Chief of Staff**, I work with the CEO and CTO on product strategy, engineering priorities, and India go-to-market.",
       chapters: [
         {
           title: "Chief of Staff",
           points: [
-            "**Translate founder priorities into coordinated execution**, carrying work across product, customer experience, hiring, GTM, and operations and following through with the people involved.",
-            "**Bring customer and developer insight into founder discussions**, connecting what teams need in practice with product plans and company priorities.",
-            "**Coordinate hiring across engineering, marketing, design, and developer relations**, having joined as the company's first hire and remained involved as the team expanded.",
-            "**Own onboarding for new teammates**, coordinating their transition into the company and their work with the team.",
-            "**Coordinate launches across product, engineering, and GTM**, bringing together release readiness, documentation, demos, content, and developer outreach.",
-            "**Independently owned US event logistics from India**, coordinating operational preparations and related dinners for ArmorIQ's event participation.",
+            "**Shape product and growth priorities with the CEO and CTO**, bringing customer and developer evidence into decisions about what to build and where to invest in distribution.",
+            "**Made the case for a dedicated Developer Products function** and worked with the CTO on how to share engineering time with Enterprise.",
+            "**Hired ArmorIQ’s India team** across engineering, design, and developer relations, and worked with the founders on India go-to-market.",
           ],
         },
         {
@@ -96,8 +93,7 @@ export const work: WorkItem[] = [
             "**Started ArmorIQ's developer program**, connecting technical education, community engagement, onboarding, and product feedback.",
             "**Improved the SDK adoption journey** by instrumenting activation, diagnosing integration failures, and prioritizing documentation and developer experience.",
             "**Supported customer adoption at ArmorIQ**, building tailored demos, onboarding customers and partners, and translating their feedback into product improvements.",
-            "**Organized 20+ events in one year**, including hackathons and technical programs that helped developers explore and build with ArmorIQ.",
-            "**Give technical talks** to explain how developers can govern AI agents and hear where they need more support.",
+            "**Ran hackathons and gave technical talks across India**, working with university and developer-community partners.",
             "**Run developer sessions on Twitter/X and Discord**, answer technical and product questions, and bring recurring feedback into product and documentation improvements.",
             "**Own launch planning and developer-facing content**, creating product demos, technical material, AI-assisted launch videos, and outreach around releases.",
             "**Lead India GTM and ecosystem engagement with founder input**, building relationships across universities, developer communities, events, and partners.",

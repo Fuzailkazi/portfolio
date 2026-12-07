@@ -2,7 +2,7 @@ import type { AboutContent } from "@/lib/types";
 import { armoriq } from "./armoriq";
 
 export const about: AboutContent = {
-  bio: `I’m ${armoriq.role} at ArmorIQ. I joined as the first hire and founding product manager and set the early roadmap. I now lead developer products and developer relations. As Chief of Staff, I work with the founders on product strategy, marketing, growth, and engineering priorities, alongside hiring and company operations. Previously, I helped improve onboarding at AccelChain and led the launch of Marketplace.`,
+  bio: `I’m ${armoriq.role} at ArmorIQ. I joined as the first hire and founding product manager. I now lead developer products and work with the CEO and CTO on product strategy, where to focus engineering time, and how we grow in India. I helped build the India team and took our developer program across the country. Previously, I helped improve onboarding at AccelChain and led the launch of Marketplace.`,
   labels: {
     trajectory: "Trajectory",
     whatIRun: "What I bring",
@@ -10,10 +10,16 @@ export const about: AboutContent = {
   },
   trajectory: [
     {
+      version: "v3.2",
+      role: "ArmorIQ · Head of Developer Products",
+      date: "Oct 2026",
+      line: "Made the case for a dedicated developer products function and took ownership of ArmorTools, SDK onboarding, and developer adoption.",
+    },
+    {
       version: "v3.1",
       role: "ArmorIQ · Chief of Staff",
       date: "Apr 2026",
-      line: "Stepped into Chief of Staff and began coordinating hiring, launches, and operating priorities with the founders.",
+      line: "Started working directly with the CEO and CTO on product priorities, hiring, and India go-to-market.",
     },
     {
       version: "v3.0.1",
@@ -62,17 +68,17 @@ export const about: AboutContent = {
     {
       name: "Developer products",
       description:
-        "I lead the roadmap and growth for ArmorTools and its plugins, lead product direction for the SDK, and contribute code on GitHub.",
+        "I lead ArmorTools and its plugins, own SDK onboarding, and make decisions about what to build, how to price it, and how to launch it.",
     },
     {
       name: "Developer relations",
       description:
-        "I lead developer relations at ArmorIQ, including the Cookbook, documentation, and community events. I give technical talks and bring developer feedback into product planning.",
+        "I built ArmorIQ’s developer program across India through hackathons, technical talks, and community partnerships. I bring what developers tell me back into product planning.",
     },
     {
-      name: "GTM and operations",
+      name: "Founder partnership",
       description:
-        "Lead India go-to-market and take responsibility for the local team, office operations, partnerships, and the coordination that keeps work moving.",
+        "I work with the founders on product strategy, how we share engineering time across products, and which partnerships and hires support our plans in India.",
     },
     {
       name: "Intent evaluation",

@@ -1,4 +1,4 @@
-import { armoriq } from "./armoriq";
+import { armorMetrics, armoriq } from "./armoriq";
 
 export const experience = [
   {
@@ -6,19 +6,23 @@ export const experience = [
     role: armoriq.role,
     period: "2025 — present",
     summary:
-      "I joined as **ArmorIQ’s first hire and founding product manager** and owned the roadmap from the start. I now lead developer products and developer relations, and work with the founders across product strategy, marketing, growth, and engineering.",
+      `I joined as **ArmorIQ’s first hire and founding product manager**. I set engineering priorities with the CTO, shipped code, and led product, marketing, and go-to-market. I grew ArmorTools from $0 to **${armorMetrics.launchRevenue.value} in revenue in two months** and reached **${armorMetrics.recurringRevenue.value} MRR**. On the enterprise side, I helped win **around 15 customers** and reach **${armorMetrics.enterpriseArr.value} ARR in the first few months**.`,
     contributions: [
-      "**Lead the roadmap, launches, and growth** for ArmorTools and its plugins, and lead product direction for the SDK.",
+      `**Led the ArmorTools go-to-market**, taking the product from $0 to ${armorMetrics.launchRevenue.value} in revenue within two months and reaching ${armorMetrics.recurringRevenue.value} in monthly recurring revenue.`,
+      `**Helped grow early enterprise ARR to ${armorMetrics.enterpriseArr.value}**, working with the founders on product demos, onboarding, and feedback from early customers.`,
+      "**Made the case for a dedicated Developer Products function** and took ownership of it in October 2026, from roadmap and pricing through launch and adoption.",
+      "**Helped shape company priorities with the founders**, including how Developer Products and Enterprise divide responsibilities and share engineering time.",
+      "**Built ArmorIQ’s developer program across India**, organizing events with universities and developer communities.",
+      "**Lead ArmorTools and its coding-agent plugins**, including the console roadmap, Free and Pro packaging, and the Pro launch.",
+      "**Shipped ArmorTools integrations for seven coding agents** with engineering. I wrote technical specs and contributed code to ArmorTools and the platform frontend.",
+      "**Rebuilt Python and TypeScript SDK onboarding** around five steps to a first governed tool call.",
+      "**Created the open-source ArmorIQ Cookbook**, including the recipe schema, automated checks, and the Google ADK Ops Copilot reference app.",
       "**Proposed Intent Gym and lead it with engineers**, defining how we evaluate whether agent actions match the tasks they were given.",
-      "**Lead developer relations**, including the ArmorIQ Cookbook, documentation, developer events, and technical talks.",
-      "**Contribute code on GitHub**, including work on ArmorTools, the ArmorIQ platform frontend, and prototypes that help test product decisions.",
       "**Owned product vision, strategy, and roadmap** for the agent runtime security SDK and platform, serving AI engineers, security teams, and internal product teams. Built the product function around **250+ discovery conversations**.",
       "**Defined the shared API and SDK foundation** across authentication, policy invocation, tool permissions, logging, failure states, usage metering, and integration behavior.",
-      "**Improved the SDK adoption journey** by instrumenting activation, diagnosing integration failures, and prioritizing documentation and developer experience.",
       "**Shipped ArmorClaude, ArmorCodex, and ArmorClaw on one integration pattern** in partnership with engineering.",
       "**Supported customer adoption at ArmorIQ**, building tailored demos, onboarding customers and partners, and translating their feedback into product improvements.",
       "**Owned security evaluation strategy** for prompt injection, tool misuse, excessive permissions, and unsafe agent behavior, balancing enforcement with developer experience and latency budgets.",
-      "**Lead India go-to-market**, connecting university and community partnerships to developer adoption.",
     ],
     href: armoriq.workHref,
     linkLabel: "Read the ArmorIQ case study →",
