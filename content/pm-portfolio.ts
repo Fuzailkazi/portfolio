@@ -1,8 +1,8 @@
-import { armoriq } from "./armoriq";
+import { armorMetrics, armoriq } from "./armoriq";
 
 export const pmPortfolio = {
-  intro: "I work with founders on what to build, how to launch it, and how to grow adoption.",
-  bio: "I joined ArmorIQ as its first hire and founding product manager and owned the roadmap from the start. Today I lead the products developers use to govern AI agents, run developer relations, and contribute code. As Chief of Staff, I work with the founders on product strategy, marketing, growth, and what we need from engineering to deliver.",
+  intro: "I build developer products and take them to market.",
+  bio: "I joined ArmorIQ as its first hire and founding product manager. I lead Developer Products from roadmap and pricing through launch, and I write specs, build prototypes, and ship code alongside engineering. As Chief of Staff, I work with the CEO and CTO on product strategy, engineering priorities, and growth.",
   supporting:
     "Previously at AccelChain (Acqui-hired), I combined product management and developer relations to improve platform onboarding and launch Marketplace.",
   actions: {
@@ -58,26 +58,31 @@ export const productCases = [
   {
     slug: "armoriq",
     company: "ArmorIQ",
-    title: "Building the developer product portfolio at ArmorIQ",
+    title: "Turning ArmorIQ’s developer tools into a product line",
     summary:
-      "Built the product function as ArmorIQ’s first hire, led ArmorTools and its plugins from roadmap through growth, and proposed Intent Gym.",
-    focus: "Developer products · Agent tooling · Evaluations",
-    outcome: "Three initial integrations shipped on a shared foundation",
-    role: armoriq.role,
+      "Built the developer products function, led ArmorTools from pricing to launch, and shipped the SDK onboarding and open-source Cookbook that help developers get started.",
+    focus: "Product strategy · Hands-on engineering · Go-to-market",
+    outcome: "Grew ArmorTools from $0 to $80,000 in revenue in two months",
+    role: `${armoriq.role}. I own developer products from idea to revenue: strategy, roadmap, pricing, docs, launches, and developer relations.`,
     context:
-      "I joined ArmorIQ as its first hire and founding product manager, when the product was still an idea. I set the early roadmap, worked directly with developers, and saw that manual integrations were slowing onboarding. Developers needed a consistent way to add security controls to their agent workflows.",
+      "I joined ArmorIQ as its first hire and founding product manager. By autumn 2026, developers were installing our coding-agent plugins, but nobody owned what happened after the install. Engineering time went to enterprise customers, there was no paid plan, and the SDK docs started halfway through a developer’s journey. I made the case to the CEO and CTO for a dedicated function, and in October 2026 I became Head of Developer Products.",
     decision:
-      "I defined a shared API and SDK across products so each integration could reuse the same rules for authentication, permissions, policy checks, and logging.",
+      "I positioned ArmorTools on a problem developers told us they had. In my survey of agent users, most ran two or more coding agents and wanted to see what those agents did. The pitch became “see and control everything your agents do”: show every session and tool call first, then let developers allow, hold, or block. I set the function’s north star as active developers, counted by a verified agent intent in the last 30 days, so the team grows real usage rather than install counts.",
     approach:
-      "I turned developer feedback into roadmap priorities, prototyped onboarding flows, and contributed code on GitHub. I worked with engineers on API contracts and release readiness, then used demos, events, and technical talks to introduce the tools and learn where developers got stuck.",
+      "I set the roadmap, wrote specs alongside engineering, and contributed code to ArmorTools and the platform frontend. I built the Cookbook’s recipe schema, validator, CI checks, and browser, then wrote a Google ADK reference app to show approvals and blocks in action. For go-to-market, I decided how to price and package Pro and put it in front of developers through hackathons, talks, and community programs. I made a runnable example and documentation part of each launch.",
     outcomeDetail:
-      "The team shipped ArmorClaude, ArmorCodex, and ArmorClaw using the same integration pattern. I lead ArmorTools growth and the roadmap for its plugins. I also proposed Intent Gym and now lead the evaluation work with engineering.",
+      "I launched ArmorTools Pro and grew the product from $0 to $80,000 in revenue within two months. ArmorTools reached $5,000 in monthly recurring revenue. We shipped integrations for seven coding agents and gave developers two ways to get started: a five-step SDK onboarding path and runnable examples in the open-source Cookbook.",
     additionalStory: {
       id: "chief-of-staff",
-      title: "Chief of Staff at ArmorIQ",
-      text: "I bring customer and developer feedback to the founders when we discuss product and growth priorities. For launches, I coordinate engineering release readiness with developer documentation, demos, marketing content, and outreach. I also work with the founders on India go-to-market and coordinate hiring across engineering, marketing, design, and developer relations.",
+      title: "Chief of Staff: shaping strategy with the founders",
+      text: `I work directly with the CEO and CTO on which customers to build for, where to focus engineering time, and how to grow in India. I helped win around 15 enterprise customers and reach ${armorMetrics.enterpriseArr.value} in enterprise ARR in the first few months, working on product demos and customer onboarding alongside the founders. When developer tools and enterprise work were competing for the same engineers, I proposed a split: Developer Products owns the tools developers use, Enterprise owns the agents companies build, and both build on the same SDK. I worked with the CTO to plan shared engineering time and hired ArmorIQ’s India team across engineering, design, and developer relations.`,
     },
-    evidence: [],
+    evidence: [
+      armorMetrics.launchRevenue,
+      armorMetrics.recurringRevenue,
+      armorMetrics.enterpriseArr,
+      armorMetrics.enterpriseCustomers,
+    ],
   },
 ];
 
