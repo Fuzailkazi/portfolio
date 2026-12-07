@@ -60,7 +60,7 @@ export default async function HomePage() {
           <h2 id="armoriq-work">{armoriq.portfolioTitle}</h2>
         </div>
         <div className="armoriq-work-grid">
-          {armoriq.workAreas.map((area) => (
+          {armoriq.workAreas.filter((area) => area.summary).map((area) => (
             <article className="armoriq-work-card" key={area.id}>
               <h3>{area.title}</h3>
               <p>{area.summary}</p>
