@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "weekly-updates-0907-0911",
+    title: "Weekly Updates (09/07 - 09/11)",
+    date: "2026-09-15",
+    excerpt: "An update on kernel-level intent enforcement and how agent permissions are rechecked.",
+  },
+  {
     slug: "getting-started-with-the-armoriq",
     title: "Getting Started with the ArmorIQ SDK",
     date: "2026-09-08",
