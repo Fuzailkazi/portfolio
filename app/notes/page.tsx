@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/content/site";
-import { getAllNotes } from "@/lib/notes";
+import { substackWriting } from "@/content/substack-writing";
+import { formatNoteDate, getAllNotes } from "@/lib/notes";
 
 export default async function NotesPage() {
   const notes = await getAllNotes();
@@ -24,6 +25,33 @@ export default async function NotesPage() {
             <p className="mt-1 text-[13px] text-text-2">{note.excerpt}</p>
           </Link>
         ))}
+        <section
+          id="armoriq-substack"
+          className="portfolio-section"
+          aria-labelledby="substack-heading"
+        >
+          <div className="section-heading">
+            <h2 id="substack-heading">ArmorIQ Substack</h2>
+          </div>
+          <p className="section-intro">Published posts I contributed to with the ArmorIQ team.</p>
+          {substackWriting.map((post) => (
+            <a
+              className="writing-row"
+              href={`https://armoriq.substack.com/p/${post.slug}`}
+              key={post.slug}
+            >
+              <div>
+                <h3>
+                  {post.title} <span aria-hidden="true">↗</span>
+                </h3>
+                <p>{post.excerpt}</p>
+                <time className="small-label mt-2 block" dateTime={post.date}>
+                  {formatNoteDate(post.date)}
+                </time>
+              </div>
+            </a>
+          ))}
+        </section>
       </div>
     </div>
   );

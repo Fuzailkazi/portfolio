@@ -155,6 +155,9 @@ export default async function HomePage() {
             </div>
           </Link>
         ))}
+        <Link className="text-link mt-4 inline-block" href="/notes#armoriq-substack">
+          My ArmorIQ Substack contributions →
+        </Link>
       </section>
       <section className="portfolio-section">
         <h2>Recently</h2>
