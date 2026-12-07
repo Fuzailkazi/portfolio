@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "weekly-updates-1123-1127",
+    title: "Weekly Updates (11/23 - 11/27)",
+    date: "2026-11-30",
+    excerpt: "An introduction to Inty in the dashboard and a way to preview what policies would block.",
+  },
+  {
     slug: "your-agent-will-read-something-that-794",
     title: "Your agent will read something that lies to it. Here’s what happens next.",
     date: "2026-11-26",
