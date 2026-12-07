@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "weekly-updates-1102-1106",
+    title: "Weekly Updates (11/02 - 11/06)",
+    date: "2026-11-11",
+    excerpt: "A roundup of changes to kernel enforcement and the policy editor.",
+  },
+  {
     slug: "weekly-update-2610-to-3010",
     title: "Weekly Update 26/10 to 30/10",
     date: "2026-11-03",
