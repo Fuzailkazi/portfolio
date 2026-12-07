@@ -49,7 +49,7 @@ export const experience = [
     role: "Developer Relations Intern",
     period: "2023",
     summary:
-      "Joined as **DApp World's first DevRel**, building community programs and developer support processes from the ground up.",
+      "As **DApp World’s first DevRel**, I taught **1,200+ developers** through workshops, bootcamps, and hackathons. The technical content and community campaigns I ran helped grow the user base by **15%**.",
     contributions: [
       "**Served as the community's primary point of contact**, responding to questions and helping maintain a welcoming, supportive atmosphere.",
       "**Helped new members onboard** by explaining the platform, sharing useful resources and updates, and creating guides that made information easier to find.",
