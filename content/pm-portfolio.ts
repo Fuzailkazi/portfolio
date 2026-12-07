@@ -45,7 +45,7 @@ export const productCases = [
     decision:
       "Focus on helping developers complete the path to a first deployment on the platform. I worked on deployment guidance and feature sequencing, translating developer feedback into scoped improvements with engineering.",
     approach:
-      "I helped improve the platform deployment flow, reviewed the experience before launch, and supported developers with documentation, tutorials, and workshops.",
+      "I helped improve the platform deployment flow and supported developers with documentation, tutorials, and workshops. On the ecosystem side, I worked on Solana and Polkadot integrations, turning grant-backed requirements into product tasks and developer workflows.",
     outcomeDetail:
       "The deployment flow changes reduced time-to-first-deploy by 35%. This was a team outcome; my contribution covered developer research, product scoping, deployment guidance, and collaboration with engineering.",
     additionalStory: {

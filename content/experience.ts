@@ -33,13 +33,13 @@ export const experience = [
     role: "Product Manager",
     period: "2024 — 2025",
     summary:
-      "Worked across **product management and developer relations**, turning developer feedback into product priorities and helping teams get started with AccelChain.",
+      "I helped turn **Solana and Polkadot ecosystem requirements** into platform integrations and developer workflows. I worked with engineering to cut time to first deployment by **35%** and led Marketplace from launch to AccelChain’s **largest acquisition channel in two months**.",
     contributions: [
       "**Managed product priorities and requirements** for a platform serving **5,000+ daily active developers**, working with engineering on improvements informed by developer feedback.",
       "**Interviewed 30+ developers and helped improve the platform deployment flow**. The team’s changes reduced time-to-first-deploy by **35%**.",
       "**Led product planning and launch for AccelChain Marketplace**, which became the platform's **largest acquisition channel within two months**.",
       "**Supported developer adoption through documentation, tutorials, workshops, and the AccelChain Build Program**, which supported **100+ developers** and **20+ production-ready projects**.",
-      "**Contributed to Solana and Polkadot platform integrations** as part of the team's grant-supported ecosystem work.",
+      "**Contributed to grant-backed Solana and Polkadot integrations**, translating ecosystem requirements into product tasks and developer workflows.",
     ],
     href: "/work/accelchain-product",
     linkLabel: "Read the full story →",
