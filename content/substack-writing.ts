@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "on-plan-isnt-safe-enough",
+    title: "On Plan Isn’t Safe Enough",
+    date: "2026-12-04",
+    excerpt: "Agent Intent Gym research on why following a plan doesn’t guarantee safe execution.",
+  },
+  {
     slug: "the-people-putting-armoriq-on-the",
     title: "The people putting ArmorIQ on the map",
     date: "2026-12-01",
