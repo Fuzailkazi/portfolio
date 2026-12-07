@@ -53,6 +53,7 @@ export default async function HomePage() {
             {pmPortfolio.actions.work} →
           </Link>
           <Link href="/about">{pmPortfolio.actions.about}</Link>
+          <Link href="/community">Community work →</Link>
         </div>
         <MetricGrid
           className="outcome-panel"
