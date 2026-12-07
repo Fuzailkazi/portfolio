@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "weekly-updates-0914-1016",
+    title: "Weekly Updates (09/14 - 10/16)",
+    date: "2026-10-26",
+    excerpt: "ArmorIQ’s product roundup for mid-September through mid-October.",
+  },
+  {
     slug: "weekly-updates-0907-0911",
     title: "Weekly Updates (09/07 - 09/11)",
     date: "2026-09-15",
