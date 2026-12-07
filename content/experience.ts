@@ -65,7 +65,7 @@ export const experience = [
     role: "Product Intern",
     period: "Jan 2022 — Dec 2022",
     summary:
-      "Worked at a **college-incubated startup founded by university seniors**, helping develop games and immersive VR experiences.",
+      "I contributed to **three projects** at a college-incubated studio: the open-world game Local Streets and two VR experiences. I managed product and voiced a character for Local Streets, and helped build a university campus tour and a recreation of Raigad Fort.",
     contributions: [
       "**Served as Product Manager for Local Streets**, a GTA-inspired open-world game, and voiced one of its characters.",
       "**Helped develop a VR campus tour for MIT ADT University.**",
