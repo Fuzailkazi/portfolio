@@ -3,6 +3,7 @@ import { armorMetrics, armoriq } from "./armoriq";
 export const experience = [
   {
     company: "ArmorIQ",
+    logo: "/armoriq.png",
     role: armoriq.role,
     period: "2025 — present",
     summary:
@@ -30,6 +31,7 @@ export const experience = [
   {
     company: "AccelChain",
     displayCompany: "AccelChain (Acqui-hired)",
+    logo: "/accelchain.jpg",
     role: "Product Manager",
     period: "2024 — 2025",
     summary:
@@ -46,6 +48,7 @@ export const experience = [
   },
   {
     company: "DApp World",
+    logo: "/dapp-world.png",
     role: "Developer Relations Intern",
     period: "2023",
     summary:
@@ -62,6 +65,7 @@ export const experience = [
   },
   {
     company: "Eastern Royal Company",
+    logo: "/eastern-royal-company.png",
     role: "Product Intern",
     period: "Jan 2022 — Dec 2022",
     summary:

@@ -100,7 +100,19 @@ export default async function HomePage() {
           return (
             <article className="profile-experience" key={item.company}>
               <div className="experience-title">
-                <Link href={`/work#${item.company.toLowerCase().replaceAll(" ", "-")}`}>
+                <Link
+                  className="inline-flex items-center gap-2"
+                  href={`/work#${item.company.toLowerCase().replaceAll(" ", "-")}`}
+                >
+                  {item.logo && (
+                    <Image
+                      src={item.logo}
+                      alt=""
+                      width={36}
+                      height={36}
+                      className="size-9 shrink-0 rounded-md border border-border bg-white object-contain"
+                    />
+                  )}
                   <h3>{item.displayCompany ?? item.company}</h3>
                 </Link>
                 <span>{item.period}</span>
