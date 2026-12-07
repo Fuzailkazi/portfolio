@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ChangelogTail } from "@/components/ui/ChangelogTail";
-import { armoriq } from "@/content/armoriq";
+import { MetricGrid } from "@/components/ui/MetricGrid";
+import { armorMetrics, armoriq } from "@/content/armoriq";
 import { site } from "@/content/site";
 import { experience } from "@/content/experience";
 import { projects } from "@/content/projects";
@@ -53,6 +54,15 @@ export default async function HomePage() {
           </Link>
           <Link href="/about">{pmPortfolio.actions.about}</Link>
         </div>
+        <MetricGrid
+          className="outcome-panel"
+          label="ArmorIQ results"
+          metrics={[
+            armorMetrics.launchRevenue,
+            armorMetrics.sdkInstalls,
+            armorMetrics.enterpriseArr,
+          ]}
+        />
       </section>
 
       <section className="portfolio-section" aria-labelledby="armoriq-work">

@@ -12,10 +12,29 @@ const opsCopilot = {
   href: "https://docs.armoriq.ai/cookbook/adk-agent",
 };
 
+export const armorMetrics = {
+  launchRevenue: { value: "$80,000", label: "ArmorTools revenue in its first two months" },
+  recurringRevenue: { value: "$5,000", label: "ArmorTools monthly recurring revenue" },
+  enterpriseArr: { value: "$300,000", label: "ArmorIQ enterprise ARR in the first few months" },
+  enterpriseCustomers: { value: "≈15", label: "ArmorIQ enterprise customers" },
+  paidCustomers: { value: "≈1,000", label: "ArmorTools paid customers" },
+  freeUsers: { value: "≈3,000", label: "ArmorTools free users" },
+  sdkInstalls: { value: "64,000", label: "ArmorIQ SDK installs" },
+  claudeDownloads: { value: "≈12,000", label: "ArmorClaude downloads" },
+  codexDownloads: { value: "9,000", label: "ArmorCodex downloads" },
+};
+
 export const armoriq = {
   role: "Head of Developer Products & Chief of Staff",
   workHref,
   portfolioTitle: "What I built at ArmorIQ",
+  adoptionEvidence: [
+    armorMetrics.paidCustomers,
+    armorMetrics.freeUsers,
+    armorMetrics.sdkInstalls,
+    armorMetrics.claudeDownloads,
+    armorMetrics.codexDownloads,
+  ],
   workAreas: [
     {
       id: toolsId,

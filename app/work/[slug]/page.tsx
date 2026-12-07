@@ -1,5 +1,6 @@
 import { caseLabels, productCases } from "@/content/pm-portfolio";
 import { armoriq } from "@/content/armoriq";
+import { MetricGrid } from "@/components/ui/MetricGrid";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { work, workPage } from "@/content/work";
@@ -55,14 +56,11 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
               {productCase.role}
             </p>
             {productCase.evidence.length > 0 && (
-              <dl className="outcome-grid story-evidence">
-                {productCase.evidence.map((figure) => (
-                  <div key={figure.label}>
-                    <dt>{figure.label}</dt>
-                    <dd>{figure.value}</dd>
-                  </div>
-                ))}
-              </dl>
+              <MetricGrid
+                className="story-evidence"
+                label="Product outcomes"
+                metrics={productCase.evidence}
+              />
             )}
             {[
               { label: caseLabels.context, text: productCase.context },
@@ -75,6 +73,12 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
                 <p>{section.text}</p>
               </section>
             ))}
+            {slug === "armoriq" && (
+              <section id="adoption">
+                <h2>Developer adoption</h2>
+                <MetricGrid metrics={armoriq.adoptionEvidence} />
+              </section>
+            )}
             <section id={productCase.additionalStory.id}>
               <h2>{productCase.additionalStory.title}</h2>
               <p>{productCase.additionalStory.text}</p>
@@ -88,7 +92,8 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
                     <div className="armoriq-resource-links">
                       {area.resources.map((resource) => (
                         <a className="text-link" href={resource.href} key={resource.href}>
-                          {resource.label} <span aria-hidden="true">↗</span>
+                          {resource.label}{" "}
+                          <span aria-hidden="true">{resource.href.startsWith("/") ? "→" : "↗"}</span>
                         </a>
                       ))}
                     </div>
