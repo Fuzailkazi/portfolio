@@ -1,5 +1,11 @@
 export const substackWriting = [
   {
+    slug: "policy-studio-now-shows-how-your",
+    title: "Policy Studio now shows how your agents actually use their tools",
+    date: "2026-11-14",
+    excerpt: "A release note on seeing recent tool usage alongside the policy that governs it.",
+  },
+  {
     slug: "weekly-updates-1102-1106",
     title: "Weekly Updates (11/02 - 11/06)",
     date: "2026-11-11",
