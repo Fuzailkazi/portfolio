@@ -82,7 +82,7 @@ export const armoriq = {
       detail:
         "I built ArmorIQ’s developer program across India with universities and developer communities. I ran hackathons and gave technical talks, including an SDK build at StackFlow in Hyderabad and a talk at Microsoft’s Bengaluru office. Working with developers at these events showed me where they got stuck and what we needed to fix in onboarding and documentation. I launched a Discord early-tester program to keep getting feedback after the events.",
       homeLinks: [],
-      resources: [],
+      resources: [{ label: "Community work", href: "/community" }],
     },
     {
       id: "operating-system",
